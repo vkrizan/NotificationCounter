@@ -5,7 +5,8 @@
     "47",
     "48",
     "49",
-    "50"
+    "50",
+    "51"
   ],
   "description": "Shows number of notifications in queue.",
   "uuid": "NotificationCounter@coolllsk",
